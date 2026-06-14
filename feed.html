@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zap - Feed</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <nav class="container">
+        <ul>
+            <li><strong>zap</strong></li>
+        </ul>
+        <ul>
+            <li><a href="#" class="secondary">Início</a></li>
+            <li><a href="#" class="secondary">Buscar</a></li>
+            <li><a href="#" class="secondary">Perfil</a></li>
+            <li><a href="index.html" class="contrast outline">Sair</a></li>
+        </ul>
+    </nav>
+
+    <main class="container feed-container">
+        
+        <article class="new-post-card">
+            <div class="user-info">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7Cqd2pPRKv1Te_-b5ZcoYTp3dm5WtTbfPjQ&s" alt="Avatar do usuário" class="avatar">
+                <div>
+                    <strong>Eren yeager</strong>
+                    <span class="username">@aurudo</span>
+                </div>
+            </div>
+            <form onsubmit="event.preventDefault(); alert('Post criado (Simulação)!');">
+                <textarea placeholder="O que está acontecendo no mundo do código?" rows="3" required></textarea>
+                <div class="button-container">
+                    <button type="submit" class="btn-post">Publicar</button>
+                </div>
+            </form>
+        </article>
+
+        <section class="posts-timeline">
+            <h3>Posts recentes</h3>
+            
+            <article class="post">
+                <div class="user-info">
+                    <img src="https://cdn.dribbble.com/userupload/21462701/file/original-ae0139d84be4d89436b891790e5c5aa0.png?resize=400x0" alt="Avatar do Batman" class="avatar">
+                    <div>
+                        <strong>bruce wayne</strong>
+                        <span class="username">@bat_man</span>
+                    </div>
+                </div>
+                <p class="post-text">
+                    "quem muito ouve opouco escuta"
+                </p>
+                <footer class="post-actions">
+                    <span>❤️ 67 Curtidas</span>
+                    <span>💬 12 Comentários</span>
+                </footer>
+            </article>
+
+            <article class="post">
+                <div class="user-info">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Ada_Lovelace_portrait.jpg/250px-Ada_Lovelace_portrait.jpg" alt="Avatar ada" class="avatar">
+                    <div>
+                        <strong>Ada Lovelace</strong>
+                        <span class="username">@first_coder</span>
+                    </div>
+                </div>
+                <p class="post-text">
+                    Farmei aura 🚀
+                </p>
+                <footer class="post-actions">
+                    <span>❤️ 128 Curtidas</span>
+                    <span>💬 32 Comentários</span>
+                </footer>
+            </article>
+        </section>
+
+    </main>
+</body>
+</html>
