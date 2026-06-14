@@ -1,0 +1,74 @@
+body {
+    background-color: var(--background-color);
+}
+
+.form-container {
+    max-width: 550px;
+    margin-top: 40px;
+}
+
+.form-links {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.feed-container {
+    max-width: 700px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.user-info div {
+    display: flex;
+    flex-direction: column;
+}
+
+.username {
+    font-size: 0.85rem;
+    color: var(--muted-color);
+}
+
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #ccc; 
+}
+
+
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btn-post {
+    width: auto;
+    padding: 8px 24px;
+}
+
+.post-actions {
+    display: flex;
+    gap: 30px;
+    font-size: 0.9rem;
+    color: var(--muted-color);
+    padding-top: 10px;
+    border-top: 1px solid var(--card-border-color);
+}
+
+.post-actions span {
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.post-actions span:hover {
+    opacity: 0.7;
+}
